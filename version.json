@@ -1,1 +1,18 @@
-{"version":"1.2.0"}
+{
+ "code": 10201,
+ "nom": "1.2.1",
+ "date": "2026-12-22T21:18:40.102Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.2.1/Medecine-chinoise-1.2.1.apk",
+ "taille": 95788991,
+ "sha256": "94b1363031a28a289860fd0e5da6cc95860ade5a687836741cc6c07ae9ca65a6",
+ "historique": [
+  {
+   "code": 10201,
+   "nom": "1.2.1",
+   "date": "22/12/2026",
+   "changements": [
+    "Mise à jour automatique : l'application propose elle-même les nouvelles versions"
+   ]
+  }
+ ]
+}
