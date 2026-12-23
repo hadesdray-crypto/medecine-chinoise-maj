@@ -1,11 +1,22 @@
 {
- "code": 10300,
- "nom": "1.3.0",
- "date": "2026-12-23T00:25:31.503Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.3.0/Medecine-chinoise-1.3.0.apk",
- "taille": 95890776,
- "sha256": "f052d585cda33a014f1b4296a262d466c104305475ae838153dce9ffa7f5a632",
+ "code": 10400,
+ "nom": "1.4.0",
+ "date": "2026-12-23T01:22:34.474Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.4.0/Medecine-chinoise-1.4.0.apk",
+ "taille": 104868279,
+ "sha256": "7ad92d4eebf1060cabe4e966bb064e43473e14fa23ade1e9ec5ffa4c36c4e184",
  "historique": [
+  {
+   "code": 10400,
+   "nom": "1.4.0",
+   "date": "23/12/2026",
+   "changements": [
+    "Personnages redessinés, homme et femme, avec de vraies mains qui montrent chaque geste",
+    "La grande planche de l'énergie : corps, organes, lunes et saisons, tout se touche",
+    "Où acheter chaque plante en France, et la liste de courses de chaque formule",
+    "150 nouvelles photos de plantes libres de droits"
+   ]
+  },
   {
    "code": 10300,
    "nom": "1.3.0",
