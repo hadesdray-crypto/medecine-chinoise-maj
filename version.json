@@ -1,11 +1,23 @@
 {
- "code": 10201,
- "nom": "1.2.1",
- "date": "2026-12-22T21:18:40.102Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.2.1/Medecine-chinoise-1.2.1.apk",
- "taille": 95788991,
- "sha256": "94b1363031a28a289860fd0e5da6cc95860ade5a687836741cc6c07ae9ca65a6",
+ "code": 10300,
+ "nom": "1.3.0",
+ "date": "2026-12-23T00:25:31.503Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.3.0/Medecine-chinoise-1.3.0.apk",
+ "taille": 95890776,
+ "sha256": "f052d585cda33a014f1b4296a262d466c104305475ae838153dce9ffa7f5a632",
  "historique": [
+  {
+   "code": 10300,
+   "nom": "1.3.0",
+   "date": "23/12/2026",
+   "changements": [
+    "33 massages dessinés : une main montre le geste, avec le rythme et l'erreur à éviter",
+    "Dos et pieds beaucoup plus complets, avec la carte du pied",
+    "Chaque massage dit quand le choisir",
+    "Les sept chakras",
+    "Tout est affiché en français (le chinois se remet dans les Réglages)"
+   ]
+  },
   {
    "code": 10201,
    "nom": "1.2.1",
