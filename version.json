@@ -1,11 +1,23 @@
 {
- "code": 10400,
- "nom": "1.4.0",
- "date": "2026-12-23T01:22:34.474Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.4.0/Medecine-chinoise-1.4.0.apk",
- "taille": 104868279,
- "sha256": "7ad92d4eebf1060cabe4e966bb064e43473e14fa23ade1e9ec5ffa4c36c4e184",
+ "code": 10500,
+ "nom": "1.5.0",
+ "date": "2026-12-23T19:57:05.405Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.5.0/Medecine-chinoise-1.5.0.apk",
+ "taille": 136891569,
+ "sha256": "04f4708f129e3ba983d6f4da7f767f2e44f3a99bc9d01d34de4357b750168fe6",
  "historique": [
+  {
+   "code": 10500,
+   "nom": "1.5.0",
+   "date": "23/12/2026",
+   "changements": [
+    "Nouvelle section Sources : les vieux livres, leurs auteurs et d'où vient chaque technique",
+    "27 grands livres chinois à lire en entier",
+    "94 images anciennes : couvertures, planches du corps, chakras",
+    "Les nouveaux personnages partout : page Corps, orbite, cabinet, soins",
+    "Les postures de qi gong dessinées"
+   ]
+  },
   {
    "code": 10400,
    "nom": "1.4.0",
