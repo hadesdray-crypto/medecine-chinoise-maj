@@ -1,11 +1,21 @@
 {
- "code": 10902,
- "nom": "1.9.2",
- "date": "2026-12-24T15:39:27.629Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.2/Medecine-chinoise-1.9.2.apk",
- "taille": 160548503,
- "sha256": "58772f0af943001f336edae3bd8463446dfb7a54c73831b1817f9e54f1694b80",
+ "code": 11000,
+ "nom": "1.10.0",
+ "date": "2026-12-24T16:33:08.732Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.10.0/Medecine-chinoise-1.10.0.apk",
+ "taille": 160639994,
+ "sha256": "35940f177eae09cfadd93381a61f653254fa70f7f185485a3c5b81086796d735",
  "historique": [
+  {
+   "code": 11000,
+   "nom": "1.10.0",
+   "date": "24/12/2026",
+   "changements": [
+    "Nouveau : le dragon raconte, en discutant avec vous",
+    "Touchez un nom, choisissez la suite, ou demandez-lui à la voix",
+    "Il peut enchaîner les récits tout seul"
+   ]
+  },
   {
    "code": 10902,
    "nom": "1.9.2",
