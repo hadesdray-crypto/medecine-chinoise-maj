@@ -1,11 +1,22 @@
 {
- "code": 10700,
- "nom": "1.7.0",
- "date": "2026-12-24T03:00:02.307Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.7.0/Medecine-chinoise-1.7.0.apk",
- "taille": 157828352,
- "sha256": "e7260faf6fcf9e422df236289d7fcc2c44a8d47188ff03d4ab609369899b9b77",
+ "code": 10800,
+ "nom": "1.8.0",
+ "date": "2026-12-24T09:26:48.631Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.8.0/Medecine-chinoise-1.8.0.apk",
+ "taille": 157843252,
+ "sha256": "6c6afa16490f3efd1a4f176a75ead986bb7e4681414608fa40f5eb6fdbe63135",
  "historique": [
+  {
+   "code": 10800,
+   "nom": "1.8.0",
+   "date": "24/12/2026",
+   "changements": [
+    "Le dragon répond aussitôt et parle plus vite",
+    "Explications courtes, menu et réglages de la voix plus simples",
+    "Bouton de vitesse à côté du bouton d'écoute",
+    "Restez appuyé sur un élément pour l'entendre"
+   ]
+  },
   {
    "code": 10700,
    "nom": "1.7.0",
