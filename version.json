@@ -1,11 +1,21 @@
 {
- "code": 10800,
- "nom": "1.8.0",
- "date": "2026-12-24T09:26:48.631Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.8.0/Medecine-chinoise-1.8.0.apk",
- "taille": 157843252,
- "sha256": "6c6afa16490f3efd1a4f176a75ead986bb7e4681414608fa40f5eb6fdbe63135",
+ "code": 10900,
+ "nom": "1.9.0",
+ "date": "2026-12-24T09:37:55.602Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.0/Medecine-chinoise-1.9.0.apk",
+ "taille": 160458576,
+ "sha256": "487d20b88b79480640641bb58baf5e9259a06d5f056ec5e359642d3898028a22",
  "historique": [
+  {
+   "code": 10900,
+   "nom": "1.9.0",
+   "date": "24/12/2026",
+   "changements": [
+    "Les personnages se tournent au doigt, dans tous les sens, même en mouvement",
+    "Deux doigts pour les rapprocher, deux touches pour les remettre droits",
+    "Points et méridiens visibles de tous les côtés"
+   ]
+  },
   {
    "code": 10800,
    "nom": "1.8.0",
