@@ -1,11 +1,21 @@
 {
- "code": 10900,
- "nom": "1.9.0",
- "date": "2026-12-24T09:37:55.602Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.0/Medecine-chinoise-1.9.0.apk",
- "taille": 160458576,
- "sha256": "487d20b88b79480640641bb58baf5e9259a06d5f056ec5e359642d3898028a22",
+ "code": 10901,
+ "nom": "1.9.1",
+ "date": "2026-12-24T10:02:20.516Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.1/Medecine-chinoise-1.9.1.apk",
+ "taille": 160463164,
+ "sha256": "94df7ac2446c5d3f8aaaef1f4a241f8c0150a96114cb1bdf8e23b70d6c6eeb0c",
  "historique": [
+  {
+   "code": 10901,
+   "nom": "1.9.1",
+   "date": "24/12/2026",
+   "changements": [
+    "Le dragon a une petite barre qui se replie",
+    "Une molette pour choisir ce qu'il fait",
+    "Ses réglages tiennent dans la bulle"
+   ]
+  },
   {
    "code": 10900,
    "nom": "1.9.0",
