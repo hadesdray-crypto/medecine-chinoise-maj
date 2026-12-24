@@ -1,11 +1,21 @@
 {
- "code": 10901,
- "nom": "1.9.1",
- "date": "2026-12-24T10:02:20.516Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.1/Medecine-chinoise-1.9.1.apk",
- "taille": 160463164,
- "sha256": "94df7ac2446c5d3f8aaaef1f4a241f8c0150a96114cb1bdf8e23b70d6c6eeb0c",
+ "code": 10902,
+ "nom": "1.9.2",
+ "date": "2026-12-24T15:39:27.629Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.9.2/Medecine-chinoise-1.9.2.apk",
+ "taille": 160548503,
+ "sha256": "58772f0af943001f336edae3bd8463446dfb7a54c73831b1817f9e54f1694b80",
  "historique": [
+  {
+   "code": 10902,
+   "nom": "1.9.2",
+   "date": "24/12/2026",
+   "changements": [
+    "Les mains des massages sont corrigées",
+    "Les poignets finissent en fondu",
+    "Les gestes sont plus fluides"
+   ]
+  },
   {
    "code": 10901,
    "nom": "1.9.1",
