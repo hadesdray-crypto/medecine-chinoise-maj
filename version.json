@@ -1,11 +1,23 @@
 {
- "code": 10600,
- "nom": "1.6.0",
- "date": "2026-12-24T02:00:35.645Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.6.0/Medecine-chinoise-1.6.0.apk",
- "taille": 144489185,
- "sha256": "804052fbb5b647764a1bd5705bf14670b3742e3bd1773fae7d4d8006ecac2d8e",
+ "code": 10700,
+ "nom": "1.7.0",
+ "date": "2026-12-24T03:00:02.307Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.7.0/Medecine-chinoise-1.7.0.apk",
+ "taille": 157828352,
+ "sha256": "e7260faf6fcf9e422df236289d7fcc2c44a8d47188ff03d4ab609369899b9b77",
  "historique": [
+  {
+   "code": 10700,
+   "nom": "1.7.0",
+   "date": "24/12/2026",
+   "changements": [
+    "Tous les gestes sont animés, homme et femme : tai-chi, cinq animaux, huit brocarts, sanda, Shaolin, wing chun, xingyi, bagua, homme ivre",
+    "Le tai-chi en combat s'anime à deux personnages",
+    "Écriture chinoise : 147 caractères à tracer, tous ceux des leçons",
+    "Le dragon propose la visite de l'application au premier démarrage",
+    "John Chang et le Mo Pai s'ouvrent depuis les arts de combat"
+   ]
+  },
   {
    "code": 10600,
    "nom": "1.6.0",
