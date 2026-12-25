@@ -1,11 +1,20 @@
 {
- "code": 11001,
- "nom": "1.10.1",
- "date": "2026-12-25T11:02:39.202Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.10.1/Medecine-chinoise-1.10.1.apk",
- "taille": 160644566,
- "sha256": "ec96aabdf3344403082a92aca8d2e289a5606cb05438358298633c0dd46b6743",
+ "code": 11100,
+ "nom": "1.11.0",
+ "date": "2026-12-25T11:15:27.211Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.11.0/Medecine-chinoise-1.11.0.apk",
+ "taille": 160647814,
+ "sha256": "d82e518cedc752850d618322eef7aa67e745f7b4482cec8fbcafc993996055e9",
  "historique": [
+  {
+   "code": 11100,
+   "nom": "1.11.0",
+   "date": "25/12/2026",
+   "changements": [
+    "Réglages plus simples, en encarts à faire glisser",
+    "La mise à jour se fait aussi depuis les réglages"
+   ]
+  },
   {
    "code": 11001,
    "nom": "1.10.1",
