@@ -1,11 +1,21 @@
 {
- "code": 11000,
- "nom": "1.10.0",
- "date": "2026-12-24T16:33:08.732Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.10.0/Medecine-chinoise-1.10.0.apk",
- "taille": 160639994,
- "sha256": "35940f177eae09cfadd93381a61f653254fa70f7f185485a3c5b81086796d735",
+ "code": 11001,
+ "nom": "1.10.1",
+ "date": "2026-12-25T11:02:39.202Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.10.1/Medecine-chinoise-1.10.1.apk",
+ "taille": 160644566,
+ "sha256": "ec96aabdf3344403082a92aca8d2e289a5606cb05438358298633c0dd46b6743",
  "historique": [
+  {
+   "code": 11001,
+   "nom": "1.10.1",
+   "date": "25/12/2026",
+   "changements": [
+    "Son : la voix se relance toute seule si elle ne sort pas",
+    "La voix part plus vite",
+    "Un message prévient si le volume est à zéro"
+   ]
+  },
   {
    "code": 11000,
    "nom": "1.10.0",
