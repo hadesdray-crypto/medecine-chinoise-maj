@@ -1,11 +1,22 @@
 {
- "code": 11200,
- "nom": "1.12.0",
- "date": "2026-12-25T11:30:48.596Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.12.0/Medecine-chinoise-1.12.0.apk",
- "taille": 160660721,
- "sha256": "20720aa2964fdeec3896d6f808cbbdf0df20ccb75910b034bcc6487148d72031",
+ "code": 11300,
+ "nom": "1.13.0",
+ "date": "2026-12-25T19:56:01.469Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.13.0/Medecine-chinoise-1.13.0.apk",
+ "taille": 160346789,
+ "sha256": "be8005d81841449b1d6de3fe23bf38fede79087061e01ba6879f058759b6425a",
  "historique": [
+  {
+   "code": 11300,
+   "nom": "1.13.0",
+   "date": "25/12/2026",
+   "changements": [
+    "Nouveau menu dans les mouvements : la fiche, la voix, le dessin",
+    "Expressions et comparaisons, expliquées quand on le demande",
+    "Chaque personnage a ses propres phrases",
+    "Les bras ne traversent plus le corps"
+   ]
+  },
   {
    "code": 11200,
    "nom": "1.12.0",
