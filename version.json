@@ -1,11 +1,21 @@
 {
- "code": 11100,
- "nom": "1.11.0",
- "date": "2026-12-25T11:15:27.211Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.11.0/Medecine-chinoise-1.11.0.apk",
- "taille": 160647814,
- "sha256": "d82e518cedc752850d618322eef7aa67e745f7b4482cec8fbcafc993996055e9",
+ "code": 11200,
+ "nom": "1.12.0",
+ "date": "2026-12-25T11:30:48.596Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.12.0/Medecine-chinoise-1.12.0.apk",
+ "taille": 160660721,
+ "sha256": "20720aa2964fdeec3896d6f808cbbdf0df20ccb75910b034bcc6487148d72031",
  "historique": [
+  {
+   "code": 11200,
+   "nom": "1.12.0",
+   "date": "25/12/2026",
+   "changements": [
+    "Voix : on touche, elle change et parle aussitôt",
+    "Des voix vraiment différentes, avec l'accent de France",
+    "Deux personnages complets, chacun avec sa voix et ses phrases"
+   ]
+  },
   {
    "code": 11100,
    "nom": "1.11.0",
