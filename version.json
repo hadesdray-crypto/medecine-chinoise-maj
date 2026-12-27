@@ -1,11 +1,20 @@
 {
- "code": 11400,
- "nom": "1.14.0",
- "date": "2026-12-27T14:51:31.831Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.14.0/Medecine-chinoise-1.14.0.apk",
- "taille": 160371743,
- "sha256": "5a3d6feaf3e28c21e6cb0f9bb02fe9068613271b3ec4e81ffdc082c81da11aeb",
+ "code": 11500,
+ "nom": "1.15.0",
+ "date": "2026-12-27T15:59:53.537Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.15.0/Medecine-chinoise-1.15.0.apk",
+ "taille": 160409954,
+ "sha256": "5644e24e3b88f97c2b3c75b90cb045d5294c318cc785577ddb4bb8f38529024e",
  "historique": [
+  {
+   "code": 11500,
+   "nom": "1.15.0",
+   "date": "27/12/2026",
+   "changements": [
+    "Choix en images",
+    "Vidéos dans l'application, avec le français écrit"
+   ]
+  },
   {
    "code": 11400,
    "nom": "1.14.0",
