@@ -1,11 +1,20 @@
 {
- "code": 11300,
- "nom": "1.13.0",
- "date": "2026-12-25T19:56:01.469Z",
- "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.13.0/Medecine-chinoise-1.13.0.apk",
- "taille": 160346789,
- "sha256": "be8005d81841449b1d6de3fe23bf38fede79087061e01ba6879f058759b6425a",
+ "code": 11400,
+ "nom": "1.14.0",
+ "date": "2026-12-27T14:51:31.831Z",
+ "apk": "https://github.com/hadesdray-crypto/medecine-chinoise-maj/releases/download/v1.14.0/Medecine-chinoise-1.14.0.apk",
+ "taille": 160371743,
+ "sha256": "5a3d6feaf3e28c21e6cb0f9bb02fe9068613271b3ec4e81ffdc082c81da11aeb",
  "historique": [
+  {
+   "code": 11400,
+   "nom": "1.14.0",
+   "date": "27/12/2026",
+   "changements": [
+    "Nouveau : l'histoire projetée, en plein écran, pour un projecteur",
+    "Au choix : la lune ou le yin-yang, et qui raconte"
+   ]
+  },
   {
    "code": 11300,
    "nom": "1.13.0",
